@@ -198,7 +198,7 @@ def decorate(canvas, document):
     canvas.setFont(REGULAR, 9.5)
     if document.page > 1:
         canvas.drawString(54, height - 28, "Shuai Shao | Curriculum Vitae")
-    canvas.drawString(54, 28, "Updated October 2026")
+    canvas.drawString(54, 28, "Updated November 2026")
     canvas.drawRightString(width - 54, 28, f"Page {document.page}")
     canvas.restoreState()
 
